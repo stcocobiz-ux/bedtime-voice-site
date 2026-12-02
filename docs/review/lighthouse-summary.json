@@ -1,0 +1,108 @@
+{
+  "en": {
+    "lighthouseVersion": "13.6.0",
+    "capturedAt": "2026-12-02T14:14:13.750Z",
+    "url": "http://127.0.0.1:8765/",
+    "viewport": {
+      "mobile": true,
+      "width": 390,
+      "height": 844,
+      "deviceScaleFactor": 1,
+      "disabled": false
+    },
+    "categories": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": "0.8 s",
+      "lcp": "1.4 s",
+      "cls": "0"
+    },
+    "network": {
+      "requests": [
+        "http://127.0.0.1:8765/",
+        "http://127.0.0.1:8765/styles.css",
+        "http://127.0.0.1:8765/assets/images/app-icon-192.png",
+        "http://127.0.0.1:8765/assets/badges/app-store-en.svg",
+        "http://127.0.0.1:8765/assets/images/hero-en-360.webp",
+        "http://127.0.0.1:8765/assets/images/record-en-240.webp",
+        "http://127.0.0.1:8765/assets/images/preview-en-240.webp",
+        "http://127.0.0.1:8765/assets/images/library-en-240.webp",
+        "http://127.0.0.1:8765/assets/images/app-icon-32.png"
+      ],
+      "externalRequests": []
+    },
+    "throttling": "simulate",
+    "notes": "Local static server; mobile emulation 390x844; scores are lab results, not a guarantee of live GitHub Pages performance.",
+    "desktop": {
+      "viewport": {
+        "mobile": false,
+        "width": 1440,
+        "height": 1000,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "width": 1440,
+      "height": 5360,
+      "categories": {
+        "accessibility": 100,
+        "seo": 100
+      }
+    }
+  },
+  "zh": {
+    "lighthouseVersion": "13.6.0",
+    "capturedAt": "2026-12-02T14:15:06.475Z",
+    "url": "http://127.0.0.1:8765/zh/",
+    "viewport": {
+      "mobile": true,
+      "width": 390,
+      "height": 844,
+      "deviceScaleFactor": 1,
+      "disabled": false
+    },
+    "categories": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": "0.8 s",
+      "lcp": "1.2 s",
+      "cls": "0"
+    },
+    "network": {
+      "requests": [
+        "http://127.0.0.1:8765/zh/",
+        "http://127.0.0.1:8765/styles.css",
+        "http://127.0.0.1:8765/assets/images/app-icon-192.png",
+        "http://127.0.0.1:8765/assets/badges/app-store-zh.svg",
+        "http://127.0.0.1:8765/assets/images/hero-zh-360.webp",
+        "http://127.0.0.1:8765/assets/images/record-zh-240.webp",
+        "http://127.0.0.1:8765/assets/images/preview-zh-240.webp",
+        "http://127.0.0.1:8765/assets/images/library-zh-240.webp",
+        "http://127.0.0.1:8765/assets/images/app-icon-32.png"
+      ],
+      "externalRequests": []
+    },
+    "throttling": "simulate",
+    "notes": "Local static server; mobile emulation 390x844; scores are lab results, not a guarantee of live GitHub Pages performance.",
+    "desktop": {
+      "viewport": {
+        "mobile": false,
+        "width": 1440,
+        "height": 1000,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "width": 1440,
+      "height": 5194,
+      "categories": {
+        "accessibility": 100,
+        "seo": 100
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "baselineCommit": "d2b094ce7df8f2eb196d3bccdd7d7daedd832b1a",
+  "legal": {
+    "privacy.html": {
+      "unchanged": true,
+      "beforeSha256": "657f1edfc9e887c72ed2cbba61eefab5ff74f8019b0d507073f0edf173f5e448",
+      "afterSha256": "657f1edfc9e887c72ed2cbba61eefab5ff74f8019b0d507073f0edf173f5e448",
+      "comparison": "Remove HTML tags and collapse whitespace; document h1 through Contact, excluding navigation and footer"
+    },
+    "terms.html": {
+      "unchanged": true,
+      "beforeSha256": "e4f6e348a34d2ac5b90db32d692b27f51fa453b18ac6a3b057053468ba1b01e7",
+      "afterSha256": "e4f6e348a34d2ac5b90db32d692b27f51fa453b18ac6a3b057053468ba1b01e7",
+      "comparison": "Remove HTML tags and collapse whitespace; document h1 through Contact, excluding navigation and footer"
+    }
+  },
+  "pages": {
+    "index.html": {
+      "internalLinksChecked": 22,
+      "downloadLinks": 2,
+      "smartAppBanner": true,
+      "openGraph": true,
+      "externalPageResources": 0
+    },
+    "zh/index.html": {
+      "internalLinksChecked": 22,
+      "downloadLinks": 2,
+      "smartAppBanner": true,
+      "openGraph": true,
+      "externalPageResources": 0
+    },
+    "support.html": {
+      "internalLinksChecked": 17,
+      "downloadLinks": 0,
+      "smartAppBanner": true,
+      "openGraph": true,
+      "externalPageResources": 0
+    },
+    "privacy.html": {
+      "internalLinksChecked": 9,
+      "downloadLinks": 0,
+      "smartAppBanner": true,
+      "openGraph": true,
+      "externalPageResources": 0
+    },
+    "terms.html": {
+      "internalLinksChecked": 9,
+      "downloadLinks": 0,
+      "smartAppBanner": true,
+      "openGraph": true,
+      "externalPageResources": 0
+    }
+  },
+  "support": {
+    "englishAnswersRetained": 8,
+    "newChineseAnswers": 8,
+    "translationReview": "docs/review/support-translations.md"
+  },
+  "runtime": {
+    "javascriptFiles": 0,
+    "thirdPartyResources": 0,
+    "cookiesOrStorageCode": false,
+    "buildStepRequired": false
+  }
+}
