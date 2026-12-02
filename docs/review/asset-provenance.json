@@ -1,0 +1,173 @@
+{
+  "note": "Hero images are the published 1.0.1 App Store artboards. Step images come from the same user-provided source material pack. Raw source captures were 1.0 (9) simulator/staging and were reused for the 1.0.1 store artboards; they are not new Build 12 runtime-test evidence.",
+  "assets": [
+    {
+      "asset": "hero",
+      "language": "en",
+      "source": "screenshot-final/iphone/en-US/01_your_voice.png",
+      "sourceSha256": "f923caa4190b386ea4676162f946101361c9d799557519c371c599bef597ebe6",
+      "transform": "Proportional resize and WebP compression only; no crop, retouch, invented UI, or audio",
+      "outputs": [
+        {
+          "file": "hero-en-360.webp",
+          "width": 360,
+          "height": 783,
+          "bytes": 25816
+        },
+        {
+          "file": "hero-en-660.webp",
+          "width": 660,
+          "height": 1435,
+          "bytes": 60180
+        }
+      ]
+    },
+    {
+      "asset": "record",
+      "language": "en",
+      "source": "reference-screenshots/BedtimeVoice-raw-screenshot-review-v3/originals/targeted-v2/raw/iphone/en-US/02_recording.png",
+      "sourceSha256": "67958ee2fbbf38211dd2ffca4d0f6d547cb149922cc2cfa8b5380c33f3dac996",
+      "transform": "Proportional resize and WebP compression only; no crop, retouch, invented UI, or audio",
+      "outputs": [
+        {
+          "file": "record-en-240.webp",
+          "width": 240,
+          "height": 522,
+          "bytes": 14912
+        },
+        {
+          "file": "record-en-480.webp",
+          "width": 480,
+          "height": 1044,
+          "bytes": 38270
+        }
+      ]
+    },
+    {
+      "asset": "preview",
+      "language": "en",
+      "source": "reference-screenshots/BedtimeVoice-raw-screenshot-review-v3/originals/targeted-v2/raw/iphone/en-US/01_authenticated_home.png",
+      "sourceSha256": "267c7fc97569784d5b8a132d85e1b71f50dc9b6744c335dc39cd72f544851f1a",
+      "transform": "Proportional resize and WebP compression only; no crop, retouch, invented UI, or audio",
+      "outputs": [
+        {
+          "file": "preview-en-240.webp",
+          "width": 240,
+          "height": 522,
+          "bytes": 11146
+        },
+        {
+          "file": "preview-en-480.webp",
+          "width": 480,
+          "height": 1044,
+          "bytes": 27274
+        }
+      ]
+    },
+    {
+      "asset": "library",
+      "language": "en",
+      "source": "reference-screenshots/BedtimeVoice-raw-screenshot-review-v3/originals/targeted-v2/raw/iphone/en-US/06_library.png",
+      "sourceSha256": "2ea6166a46f35846840ef8a61b30ca4d0891187a7556b71d5ffe8d8189d24bb8",
+      "transform": "Proportional resize and WebP compression only; no crop, retouch, invented UI, or audio",
+      "outputs": [
+        {
+          "file": "library-en-240.webp",
+          "width": 240,
+          "height": 522,
+          "bytes": 14642
+        },
+        {
+          "file": "library-en-480.webp",
+          "width": 480,
+          "height": 1044,
+          "bytes": 35802
+        }
+      ]
+    },
+    {
+      "asset": "hero",
+      "language": "zh",
+      "source": "screenshot-final/iphone/zh-Hans/01_your_voice.png",
+      "sourceSha256": "a2f2980aa06834d5fc177cea57439e91c3354defe1366a141b208cb556f0f105",
+      "transform": "Proportional resize and WebP compression only; no crop, retouch, invented UI, or audio",
+      "outputs": [
+        {
+          "file": "hero-zh-360.webp",
+          "width": 360,
+          "height": 783,
+          "bytes": 17282
+        },
+        {
+          "file": "hero-zh-660.webp",
+          "width": 660,
+          "height": 1435,
+          "bytes": 37120
+        }
+      ]
+    },
+    {
+      "asset": "record",
+      "language": "zh",
+      "source": "reference-screenshots/BedtimeVoice-raw-screenshot-review-v3/originals/targeted-v2/raw/iphone/zh-Hans/02_recording.png",
+      "sourceSha256": "1055d0930060e74a28570409a5ab3d7c1132db16e53400e2ec771220dd8221f3",
+      "transform": "Proportional resize and WebP compression only; no crop, retouch, invented UI, or audio",
+      "outputs": [
+        {
+          "file": "record-zh-240.webp",
+          "width": 240,
+          "height": 522,
+          "bytes": 14856
+        },
+        {
+          "file": "record-zh-480.webp",
+          "width": 480,
+          "height": 1044,
+          "bytes": 40996
+        }
+      ]
+    },
+    {
+      "asset": "preview",
+      "language": "zh",
+      "source": "reference-screenshots/BedtimeVoice-raw-screenshot-review-v3/originals/targeted-v2/raw/iphone/zh-Hans/01_authenticated_home.png",
+      "sourceSha256": "21b7693971391c4a537e1b13987e9238cccfc176b508aeee730510c017913b24",
+      "transform": "Proportional resize and WebP compression only; no crop, retouch, invented UI, or audio",
+      "outputs": [
+        {
+          "file": "preview-zh-240.webp",
+          "width": 240,
+          "height": 522,
+          "bytes": 9296
+        },
+        {
+          "file": "preview-zh-480.webp",
+          "width": 480,
+          "height": 1044,
+          "bytes": 25164
+        }
+      ]
+    },
+    {
+      "asset": "library",
+      "language": "zh",
+      "source": "reference-screenshots/BedtimeVoice-raw-screenshot-review-v3/originals/targeted-v2/raw/iphone/zh-Hans/06_library.png",
+      "sourceSha256": "d1770698938f28ec5afafbd9755e262fc9a29bf5fb5a59ada114c04be1e7aa48",
+      "transform": "Proportional resize and WebP compression only; no crop, retouch, invented UI, or audio",
+      "outputs": [
+        {
+          "file": "library-zh-240.webp",
+          "width": 240,
+          "height": 522,
+          "bytes": 13632
+        },
+        {
+          "file": "library-zh-480.webp",
+          "width": 480,
+          "height": 1044,
+          "bytes": 35122
+        }
+      ]
+    }
+  ]
+}
