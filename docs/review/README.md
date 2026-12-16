@@ -1,5 +1,7 @@
 # Website redesign review evidence
 
+The screenshots and Lighthouse results below document the December 2 redesign. For version 1.1, see [image provenance](asset-provenance.json) and [current static checks](static-checks.json).
+
 ## Scope
 
 English and Simplified Chinese landing pages, bilingual support, unchanged legal body text with matching site navigation/style. Existing GitHub Pages publication remains root of `main` with `build_type=legacy`. The baseline has no duplicate front matter.

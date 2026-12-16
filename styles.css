@@ -239,6 +239,13 @@ h1 em {
   gap: 40px;
   margin-top: 48px;
 }
+.step {
+  display: flex;
+  flex-direction: column;
+}
+.step-copy {
+  flex: 1 0 auto;
+}
 .step-number {
   display: block;
   font-family: var(--serif);
@@ -256,7 +263,6 @@ h1 em {
   color: var(--muted);
   font-size: 15px;
   line-height: 1.75;
-  min-height: 106px;
 }
 .step-screen {
   background: #eeeae4;
@@ -680,9 +686,6 @@ h1 em {
   .steps {
     gap: 24px;
   }
-  .step-copy p {
-    min-height: 155px;
-  }
   .privacy-grid,
   .faq-grid {
     gap: 45px;
@@ -791,7 +794,6 @@ h1 em {
     margin-top: 32px;
   }
   .step-copy p {
-    min-height: 0;
     font-size: 15px;
     line-height: 1.75;
   }

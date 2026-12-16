@@ -53,8 +53,16 @@
   },
   "support": {
     "englishAnswersRetained": 8,
-    "newChineseAnswers": 8,
-    "translationReview": "docs/review/support-translations.md"
+    "answersPerLanguage": 9,
+    "recordingHelp": "1.1"
+  },
+  "recording": {
+    "version": "1.1",
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "verifiedImages": 4
   },
   "runtime": {
     "javascriptFiles": 0,

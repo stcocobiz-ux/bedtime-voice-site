@@ -1,5 +1,5 @@
 {
-  "note": "Hero images are the published 1.0.1 App Store artboards. Step images come from the same user-provided source material pack. Raw source captures were 1.0 (9) simulator/staging and were reused for the 1.0.1 store artboards; they are not new Build 12 runtime-test evidence.",
+  "note": "The two recording screens come from the 1.1 store kit (iPhone 1206 × 2622, simulator). Hero, home and library images are retained from the 1.0.1 campaign, originally captured in a 1.0 (9) simulator. The screenshots illustrate the interface and do not establish production test results.",
   "assets": [
     {
       "asset": "hero",
@@ -25,21 +25,23 @@
     {
       "asset": "record",
       "language": "en",
-      "source": "reference-screenshots/BedtimeVoice-raw-screenshot-review-v3/originals/targeted-v2/raw/iphone/en-US/02_recording.png",
-      "sourceSha256": "67958ee2fbbf38211dd2ffca4d0f6d547cb149922cc2cfa8b5380c33f3dac996",
+      "source": "Bedtime-Voice-1.1-Store-Kit.zip/Sources/iPhone-1206x2622/en-US/SingleTake.png",
+      "sourceSha256": "02a340792aa09088bdfa057110bc54dbb3308af80b7336b001c190f48f3dcae8",
       "transform": "Proportional resize and WebP compression only; no crop, retouch, invented UI, or audio",
       "outputs": [
         {
           "file": "record-en-240.webp",
           "width": 240,
           "height": 522,
-          "bytes": 14912
+          "bytes": 13770,
+          "sha256": "baa47e2e5925d302ce70e9993b908a04c11c1eb424eef042023504e7c5106248"
         },
         {
           "file": "record-en-480.webp",
           "width": 480,
           "height": 1044,
-          "bytes": 38270
+          "bytes": 36292,
+          "sha256": "0936d469bc9620cf17f18cb2a6b41d019d4939427ea8d3b0450a0b530c015035"
         }
       ]
     },
@@ -109,21 +111,23 @@
     {
       "asset": "record",
       "language": "zh",
-      "source": "reference-screenshots/BedtimeVoice-raw-screenshot-review-v3/originals/targeted-v2/raw/iphone/zh-Hans/02_recording.png",
-      "sourceSha256": "1055d0930060e74a28570409a5ab3d7c1132db16e53400e2ec771220dd8221f3",
+      "source": "Bedtime-Voice-1.1-Store-Kit.zip/Sources/iPhone-1206x2622/zh-Hans/SingleTake.png",
+      "sourceSha256": "2a494a1369caf1b58383de51f1f0ec902a2be50bb94db8899c42780227c3eaaf",
       "transform": "Proportional resize and WebP compression only; no crop, retouch, invented UI, or audio",
       "outputs": [
         {
           "file": "record-zh-240.webp",
           "width": 240,
           "height": 522,
-          "bytes": 14856
+          "bytes": 11084,
+          "sha256": "7498aa8e6d725c5cf65c0bb6f8dc1fb4e444b6cb7a42e3a7717aafb35792431a"
         },
         {
           "file": "record-zh-480.webp",
           "width": 480,
           "height": 1044,
-          "bytes": 40996
+          "bytes": 29702,
+          "sha256": "d171936a101ccda6628669ce4f86a3191c277e3e30ff81a5e4bff1b98e1b8401"
         }
       ]
     },
