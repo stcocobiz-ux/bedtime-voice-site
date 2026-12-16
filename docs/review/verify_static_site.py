@@ -49,9 +49,34 @@ new_support=(ROOT/'support.html').read_text()
 for question,answer in old_answers:
     assert text(question) in text(new_support),question
     assert text(answer) in text(new_support),question
+en=new_support[new_support.index('id="en"'):new_support.index('id="zh"')]
 zh=new_support[new_support.index('id="zh"'):]
-assert len(re.findall(r'<h3>',zh))==8,'Missing Chinese support answer'
-results['support']={'englishAnswersRetained':8,'newChineseAnswers':8,'translationReview':'docs/review/support-translations.md'}
+for section, action, retry in [(en,'Play my recording','Privacy & Voice → Record again'),
+                               (zh,'回听我的录音','隐私与声音 → 重新录音')]:
+    assert section.count('<h3>') == 9, 'Expected eight original answers plus the 1.1 recording answer'
+    assert action in text(section) and retry in text(section)
+results['support']={'englishAnswersRetained':8,'answersPerLanguage':9,'recordingHelp':'1.1'}
+
+assets=json.loads((ROOT/'docs/review/asset-provenance.json').read_text())['assets']
+records={item['language']:item for item in assets if item['asset']=='record'}
+for lang, page, duration in [('en','index.html','65 seconds'),('zh','zh/index.html','65 秒')]:
+    html=(ROOT/page).read_text()
+    assert '30–40' not in html and '1.0.1' not in html
+    assert duration in html.split('<section class="hero">')[1].split('</section>')[0]
+    assert duration in html.split('<section class="section faq-section">')[1].split('</section>')[0]
+    tags=Page(html).tags
+    meta={a.get('name',a.get('property')):a.get('content') for t,a in tags if t=='meta'}
+    assert duration in meta['description'] and meta['description']==meta['og:description']
+    img=next(a for t,a in tags if t=='img' and 'record-' in a.get('src',''))
+    assert img['alt'] and img['src'].endswith(f'record-{lang}-480.webp?v=1.1')
+    outputs=records[lang]['outputs']
+    assert {o['width'] for o in outputs}=={240,480}
+    for item in outputs:
+        file=item['file']
+        assert f"{file}?v=1.1 {item['width']}w" in img['srcset']
+        raw=(ROOT/'assets/images'/file).read_bytes()
+        assert raw[8:12]==b'WEBP' and hashlib.sha256(raw).hexdigest()==item['sha256']
+results['recording']={'version':'1.1','languages':sorted(records),'verifiedImages':4}
 
 for name in PAGES:
     html=(ROOT/name).read_text()
